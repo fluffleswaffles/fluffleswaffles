@@ -2,30 +2,34 @@
 
 Hi! I'm **fluffles**
 
-Backend developer interested in distributed systems, networking, embedded development and low-level programming.
+Systems, embedded & fullstack developer interested in distributed systems, networking, and low-level programming.
 Currently building software used in production and experimenting with game server architecture.
 
 ![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=fluffleswaffles&layout=donut&hide_title=true&disable_animations=true&theme=gruvbox)
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)  ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)  
+Embedded: ![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)
 
-## Featured projects
+Web: ![C#](https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?logo=cshrp&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000) ![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-639?logo=css&logoColor=fff)
 
-### [BiostarEntryServer](https://github.com/fluffleswaffles/BiostarEntryServer)
-Time attendance system used in production at my workplace.  
+Game development: ![Unity](https://img.shields.io/badge/Unity-%23000000.svg?logo=unity&logoColor=white) ![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white) ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?logo=webassembly&logoColor=fff)
 
-### Project Mirage
-In progress... 
-  
-### [Speaking Easy](https://speakingeasy.ru)
-Fullstack developer for Speaking Easy project.
-
-### [Capital repairs fund 29](https://fond29.ru)
-Fullstack Developer for the Arkhangelsk Region Capital Repairs Fund website. Built a completely updated web platform from scratch using C# for the backend, and HTML5, CSS3, and JavaScript for the frontend.
+# Featured projects
 
 ### [rapuyama-linux](https://github.com/fluffleswaffles/rapuyama-linux)
-Currently trying to run linux kernel on old symbian phones (such as e6, n8, e7 and c7)
+A Linux bring-up for the Rapuyama hardware platform, Nokia phones running modern Linux.
+
+### [BiostarEntryServer](https://github.com/fluffleswaffles/BiostarEntryServer)
+Lightweight, high-performance C++ REST API wrapper (Drogon, PostgreSQL) for Biostar biometric terminals supporting time attendance tracking and user management. 
+
+### Project Mirage
+WIP MMORPG with a custom engine based on bgfx.
+
+### [Speaking Easy](https://speakingeasy.ru)
+Designed and built the Speaking Easy website. Wrote a custom backend using ASP.NET, Postgres and Redis; frontend with HTML+CSS+JS, developed games using Unity and exported them with WebGL support.
+
+### [Capital repairs fund 29](https://fond29.ru)
+Redesigned and rebuilt the Capital repairs fund 29 website from the ground up, using ASP.NET, Postgres and Redis; frontend with HTML+CSS+JS; migrated the website to Fund's own servers.
 
 ## Contact me  
   
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/fluffles69) [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/165064732141682688)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?logo=telegram&logoColor=white)](https://t.me/fluffles69) [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?&logo=discord&logoColor=white)](https://discord.com/users/165064732141682688)
